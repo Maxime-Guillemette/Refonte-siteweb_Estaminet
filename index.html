@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>L'Estaminet – Café-bistro sur la Promenade Fleury</title>
+<meta name="claude:search" content="Maquette de refonte du site de L'Estaminet, café-bistro de la rue Fleury Est à Ahuntsic, Montréal. On y voit les heures, la table d’hôte, les menus, les groupes de Noël et un formulaire de commande pour emporter. Style bistro sombre vert et laiton.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,500;0,700;1,500&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f1eee8;--fg:#1b2723;--muted:#5b6a64;--card:#e7e2d8;--line:#cfc8ba;--accent:#8a6a1f;--hero:#17302b;--hero-fg:#f1eee8;--brass:#c9a24b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101a18;--fg:#ece8df;--muted:#9fb0a9;--card:#18262a;--line:#2b3d3a;--accent:#c9a24b;--hero:#0c1614}}
+:root[data-theme="dark"]{--bg:#101a18;--fg:#ece8df;--muted:#9fb0a9;--card:#18262a;--line:#2b3d3a;--accent:#c9a24b;--hero:#0c1614}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+h1,h2,h3{font-family:"Bodoni Moda",Georgia,serif;font-weight:500;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--hero);color:var(--hero-fg)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+.logo{font-family:"Bodoni Moda",Georgia,serif;font-size:22px;font-weight:700;text-decoration:none;letter-spacing:.01em}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0;font-size:15px;flex-wrap:wrap}
+nav ul a{text-decoration:none;opacity:.88}nav ul a:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--hero);color:var(--hero-fg);padding:72px 0 64px;border-bottom:6px solid var(--brass)}
+.hero h1{font-size:clamp(46px,9vw,92px);font-weight:700;letter-spacing:-.01em}
+.hero .tag{font-family:"Bodoni Moda",Georgia,serif;font-style:italic;font-size:clamp(20px,3vw,28px);margin:14px 0 6px;color:var(--brass)}
+.hero p{max-width:52ch;margin:10px 0 0;opacity:.9}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:13px 24px;border-radius:3px;font-weight:600;text-decoration:none;border:2px solid var(--brass);cursor:pointer;font:600 16px Figtree,sans-serif}
+.btn.main{background:var(--brass);color:#14201d}
+.btn.alt{background:transparent;color:var(--hero-fg)}
+.btn:hover{filter:brightness(1.1)}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;border-bottom:1px solid var(--line)}
+.info div{padding:26px 22px;border-right:1px solid var(--line)}
+.info div:last-child{border-right:0}
+.info h3{font-size:20px;margin-bottom:6px}
+.info p{margin:0;color:var(--muted)}
+section{padding:68px 0;border-bottom:1px solid var(--line)}
+section h2{font-size:clamp(30px,5vw,44px);margin-bottom:10px}
+.lead{color:var(--muted);max-width:60ch;margin:0 0 28px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px}
+.dishes{list-style:none;margin:0;padding:0}
+.dishes li{padding:12px 0;border-bottom:1px solid var(--line)}
+.sg{font-size:13px;color:var(--accent);font-weight:600;margin-left:6px}
+.note{background:var(--card);padding:20px 22px;border-left:4px solid var(--brass)}
+.note h3{font-size:21px;margin-bottom:6px}.note p{margin:0}
+.links{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.links a{padding:10px 18px;border:1px solid var(--fg);border-radius:3px;text-decoration:none;font-weight:500}
+.links a:hover{background:var(--fg);color:var(--bg)}
+form{display:grid;gap:14px;max-width:520px}
+label{display:grid;gap:5px;font-weight:500;font-size:15px}
+input,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:3px}
+textarea{min-height:110px;resize:vertical}
+table{border-collapse:collapse;width:100%;max-width:420px}
+td{padding:7px 0;border-bottom:1px solid var(--line)}td:last-child{text-align:right;color:var(--muted)}
+footer{background:var(--hero);color:var(--hero-fg);padding:44px 0}
+footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px}
+footer h3{font-size:20px;margin-bottom:8px;color:var(--brass)}footer p{margin:0 0 6px}
+footer small{opacity:.7}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (max-width:640px){.info div{border-right:0;border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="logo" href="#haut">L'Estaminet</a>
+<ul><li><a href="#table-dhote">Table d’hôte</a></li><li><a href="#menus">Menus</a></li><li><a href="#groupes">Groupes</a></li><li><a href="#emporter">Pour emporter</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+
+<header class="hero" id="haut"><div class="wrap">
+<h1>L'Estaminet</h1>
+<p class="tag">Café-bistro sur la Promenade Fleury, depuis 1985</p>
+<p>Salades, burgers de luxe, croques, sandwichs et pizzas individuelles, une belle sélection de vins et nos desserts à l’érable. Ouvert 7 jours sur 7.</p>
+<div class="btns">
+<a class="btn main" href="https://widgets.libroreserve.com/WEB/QC014300964912/book" target="_blank" rel="noopener">Réserver une table</a>
+<a class="btn alt" href="tel:+15143890596">Appeler le 514 389-0596</a>
+</div></div></header>
+
+<div class="info wrap">
+<div><h3>Heures d’ouverture</h3><p>Dimanche au mercredi : 9 h à 22 h<br>Jeudi au samedi : 9 h à 23 h</p></div>
+<div><h3>Brunch</h3><p>9 h à 15 h les fins de semaine et jours fériés<br>9 h à 11 h 30 du lundi au vendredi</p></div>
+<div><h3>Adresse</h3><p>1340, rue Fleury Est<br>Montréal (Québec) H2C 1R3</p></div>
+</div>
+
+<section id="table-dhote"><div class="wrap">
+<h2>Table d’hôte</h2>
+<p class="lead">Notre menu est en cours jusqu’au mardi 5 janvier. Les menus de janvier arrivent bientôt. (sg) = sans gluten.</p>
+<div class="cols">
+<ul class="dishes">
+<li>Mijoté végétalien à l’indienne <span class="sg">sans gluten</span></li>
+<li>Salade au crumble de chèvre et canard confit <span class="sg">sans gluten disponible</span></li>
+<li>Risotto aux pétoncles et au rapini <span class="sg">sans gluten disponible</span></li>
+<li>Jarret d’agneau à la marocaine <span class="sg">sans gluten</span></li>
+<li>Tartare de saumon, avocat, mangue et concombres <span class="sg">sans gluten disponible</span></li>
+<li>Filet de morue sauce chimichouri <span class="sg">sans gluten</span></li>
+<li>Assiette de Noël : ragoût de patte de Grand-Maman (sans gluten), tourtière, purée de pomme de terre, choux rouges et betteraves</li>
+</ul>
+<div>
+<div class="note"><h3>Nouveauté</h3><p>Transformez votre plat préféré du menu à la carte en table d’hôte, avec soupe et café, pour 7 $.</p></div>
+<div class="note" style="margin-top:18px"><h3>Pendant les fêtes</h3><p>Ouvert, sauf les 24, 25 et 31 décembre et le 1<sup>er</sup> janvier. Brunch et menu à la carte jusqu’à 15 h du 26 décembre au 3 janvier. Table d’hôte ou carte à partir de 15 h.</p></div>
+</div></div></div></section>
+
+<section id="menus"><div class="wrap">
+<h2>Menus</h2>
+<p class="lead">Des options végétaliennes, sans gluten et sans lactose en plus de nos autres menus. Les 3 planchettes à partager : Les 3 saumons, La Festive (charcuteries et fromages) et La végane.</p>
+<div class="links">
+<a href="https://www.lestaminet.ca/midis-tables-dhote/" target="_blank" rel="noopener">Tables d’hôte du midi</a>
+<a href="https://www.lestaminet.ca/soirs-tables-dhote/" target="_blank" rel="noopener">Tables d’hôte du soir</a>
+<a href="https://www.lestaminet.ca/wp-content/uploads/2025/07/menu-carte_juin25.pdf" target="_blank" rel="noopener">Menu à la carte (PDF)</a>
+<a href="https://www.lestaminet.ca/wp-content/uploads/2025/06/menu-brunch_juin25.pdf" target="_blank" rel="noopener">Menu brunch (PDF)</a>
+</div>
+<p class="lead" style="margin-top:22px">Les prix et les menus sont sujets à changement sans préavis.</p>
+</div></section>
+
+<section id="groupes"><div class="wrap">
+<h2>Groupes et fêtes de Noël</h2>
+<p class="lead">Propositions de table d’hôte pour les groupes de 12 personnes ou plus, ou cocktail dînatoire pour les fêtes privées de 30 personnes ou plus. Il est possible de réserver la place au complet pour les groupes de plus de 30 personnes (certaines conditions s’appliquent).</p>
+<div class="links">
+<a href="https://www.lestaminet.ca/noel-2026-propositions-de-table-dhote-pour-les-groupes/" target="_blank" rel="noopener">Table d’hôte pour groupes de 12 et plus</a>
+<a href="https://www.lestaminet.ca/noel-2026-cocktail-dinatoire-pour-les-groupes-de-35-a-45-personnes/" target="_blank" rel="noopener">Cocktail dînatoire, 35 à 45 personnes</a>
+</div>
+<p style="margin-top:22px">Pour informations, appelez le 514 389-0596 ou écrivez à <a href="mailto:ncollin@lestaminet.ca">ncollin@lestaminet.ca</a>. Demandez que Nancy vous contacte et laissez votre numéro de téléphone et votre courriel.</p>
+</div></section>
+
+<section id="emporter"><div class="wrap">
+<h2>Pour emporter</h2>
+<div class="cols">
+<div>
+<p class="lead">15 % de rabais, ou 4 tables d’hôte pour le prix de 3 (les rabais ne sont pas jumelables avec une autre offre). Commandez une heure d’avance si possible, ou plusieurs jours à l’avance sans problème. Paiement sur place par Visa, Mastercard, Interac ou argent comptant.</p>
+<p>Vous préférez téléphoner? <a href="tel:+15143890596">514 389-0596</a></p>
+</div>
+<form id="cmd">
+<label>Nom<input name="nom" required autocomplete="name"></label>
+<label>Téléphone<input name="tel" type="tel" required autocomplete="tel"></label>
+<label>Date et heure de ramassage<input name="quand" required placeholder="Ex. : vendredi, 18 h"></label>
+<label>Votre commande<textarea name="cmd" required></textarea></label>
+<button class="btn main" type="submit">Envoyer la commande par courriel</button>
+</form></div></div></section>
+
+<section id="contact" style="border-bottom:0"><div class="wrap">
+<h2>Nous joindre</h2>
+<p class="lead">Nancy Collin, propriétaire.</p>
+<div class="cols">
+<div>
+<p><strong>Téléphone</strong><br><a href="tel:+15143890596">(514) 389-0596</a></p>
+<p><strong>Courriel</strong><br><a href="mailto:ncollin@lestaminet.ca">ncollin@lestaminet.ca</a><br><a href="mailto:service@lestaminet.ca">service@lestaminet.ca</a></p>
+<p><strong>Facebook</strong><br><a href="http://www.facebook.com/lestaminetbistro" target="_blank" rel="noopener">@lestaminetbistro</a>, avec des promotions ponctuelles.</p>
+</div>
+<table><caption style="text-align:left;font-weight:600;padding-bottom:6px">Heures d’ouverture</caption>
+<tr><td>Dimanche</td><td>9 h à 22 h</td></tr><tr><td>Lundi</td><td>9 h à 22 h</td></tr><tr><td>Mardi</td><td>9 h à 22 h</td></tr><tr><td>Mercredi</td><td>9 h à 22 h</td></tr><tr><td>Jeudi</td><td>9 h à 23 h</td></tr><tr><td>Vendredi</td><td>9 h à 23 h</td></tr><tr><td>Samedi</td><td>9 h à 23 h</td></tr></table>
+</div></div></section>
+
+<footer><div class="wrap">
+<div><h3>L'Estaminet</h3><p>1340, rue Fleury Est, Montréal (Québec) H2C 1R3</p><p>(514) 389-0596</p></div>
+<div><h3>Réserver</h3><p><a href="https://widgets.libroreserve.com/WEB/QC014300964912/book" target="_blank" rel="noopener">Réservation en ligne</a></p><small>Maquette de refonte. Textes et coordonnées tirés du site actuel.</small></div>
+</div></footer>
+
+<script>
+document.getElementById('cmd').addEventListener('submit',function(e){
+e.preventDefault();var f=e.target;
+var body='Nom : '+f.nom.value+'\nTéléphone : '+f.tel.value+'\nRamassage : '+f.quand.value+'\n\nCommande :\n'+f.cmd.value;
+location.href='mailto:estaminet1340@gmail.com?subject='+encodeURIComponent('Commande pour emporter – '+f.nom.value)+'&body='+encodeURIComponent(body);
+});
+</script>
+</body>
+</html>
